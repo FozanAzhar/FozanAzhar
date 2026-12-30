@@ -29,7 +29,7 @@ Building intelligent applications, reliable AI agents and practical software sol
 
 ### `01` - About Me
 
-I'm an AI Engineer at the **University of Newcastle**, based in Newcastle, Australia.
+I'm an AI Engineer , based in Newcastle, Australia.
 
 I work on building and deploying AI-powered applications, from intelligent agents and RAG systems to backend services and enterprise integrations.
 
