@@ -1,52 +1,96 @@
+
 <div align="center">
 
-# Hey, I'm Fozan 👋
+# Fozan Azhar
+
+### AI Software Engineer 
+
+Building intelligent applications, reliable AI agents and practical software solutions.
+
+<br/>
+
+<a href="https://www.linkedin.com/in/fozan-azhar-2188a122a">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+</a>
+&nbsp;
+<a href="mailto:fozanazhar28@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" />
+</a>
+&nbsp;
+<a href="https://zenodo.org/record/7969773">
+  <img src="https://img.shields.io/badge/Research-Publications-555555?style=flat-square&logo=googlescholar&logoColor=white" />
+</a>
+
+</div>
+
+<br/>
+
+---
+
+### `01` - About Me
+
+I'm an AI Engineer at the **University of Newcastle**, based in Newcastle, Australia.
+
+I work on building and deploying AI-powered applications, from intelligent agents and RAG systems to backend services and enterprise integrations.
+
+I'm particularly interested in:
+
+- Agentic AI and multi-agent systems
+- LLM evaluation, reliability and observability
+- Model Context Protocol (MCP) and tool integrations
+- Cloud Infrastructure
+
+I enjoy working across the entire development lifecycle — understanding problems, engineering solutions and getting them into production.
+
+---
+
+### `02` - Technology
+
+**Languages & Development**
 
 <p>
-  <a href="https://www.linkedin.com/in/fozan-azhar-2188a122a"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:fozanazhar28@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://zenodo.org/record/7969773"><img src="https://img.shields.io/badge/Research-blue?style=for-the-badge&logo=academia&logoColor=white"/></a>
+  <img src="https://skillicons.dev/icons?i=python,ts,js,cs,html,css&theme=dark" />
 </p>
 
-</div>
+**Frameworks & AI**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=flask,fastapi,react,nextjs,nodejs,pytorch&theme=dark" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pydantic_AI-E92063?style=flat-square" />
+  <img src="https://img.shields.io/badge/LangSmith-222222?style=flat-square" />
+  <img src="https://img.shields.io/badge/MCP-555555?style=flat-square" />
+  <img src="https://img.shields.io/badge/Azure_AI_Foundry-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" />
+</p>
+
+**Cloud & Infrastructure**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,azure,docker,git,github,linux&theme=dark" />
+</p>
 
 ---
 
-### About Me
+### `03` - Research & Publications
 
-- Masters in IT @ University of Newcastle · International Excellence Scholar 
-- I build GenAI systems - LLM agents, RAG pipelines, agentic workflows
-- Currently diving deeper into multi-agent systems and cloud-native deployments
-- Newcastle, NSW, Australia
+My Past academic research explores deep learning and computer vision models, with a focus on object detection.
 
----
+**Selected Publications**
 
-### Tech Stack
+| Research | Publication |
+|:--|:--|
+| Design and Implementation of Retail Store Object Detection using YOLO | HBRP Journal |
+| A Survey on Deep Learning Techniques for Object Detection | RAIET 2023 |
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,flask,react,ts,nodejs,aws,docker,git,linux,mysql&perline=5" />
+I've published research in academic journals and presented my work at international conferences.
+
+<div align="left">
+  <a href="https://zenodo.org/record/7969773">
+    **Explore my research and publications ↗**
   </a>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pydantic_AI-E92063?style=flat-square"/>
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Azure_OpenAI-0078D4?style=flat-square&logo=microsoftazure&logoColor=white"/>
-  <img src="https://img.shields.io/badge/RAG_Pipelines-black?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Weaviate-green?style=flat-square"/>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white"/>
-</p>
+</div>
 
 ---
-
-### Publications
-
-- 📄 *Design and Implementation of Retail Store Object Detection using YOLO* - HBRP Journal
-- 🎤 *A Survey on Deep Learning Techniques for Object Detection* - RAIET 2023
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=fozanazhar&style=flat-square&color=6C63FF"/>
-</div>
